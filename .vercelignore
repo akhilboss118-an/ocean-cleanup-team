@@ -1,0 +1,3 @@
+node_modules
+.git
+ws-echo-test.cjs

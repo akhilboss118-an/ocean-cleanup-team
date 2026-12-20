@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "ocean-cleanup-team": {
+      "root": ".",
+      "entrypoint": "render-server.js",
+      "buildCommand": "npm install"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": {
+        "type": "service",
+        "service": "ocean-cleanup-team"
+      }
+    }
+  ]
+}
